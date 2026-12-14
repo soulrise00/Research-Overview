@@ -12,3 +12,10 @@ This folded-lattice model studies how changing the connections among the same ve
 
 ## 공개 범위 / Access
 이 페이지에는 소개와 확인 범위만 공개합니다. 논문 원문은 저자의 승인을 받은 열람자에게만 제공하며, 소스 코드는 공개하지 않습니다. / This page contains summaries and verification scope only. Full papers are restricted to author-approved readers. Source code is not public.
+
+
+## 검산 사례 / A verified example
+
+27개 점의 접힌 격자에서 연결 두 개를 추가하는 경우를 비교했습니다. 확인된 한 구성에서 지정한 출발점으로부터 모든 점에 세 번 이하의 이동으로 닿을 수 있었습니다. 이는 해당 그래프와 출발점에 관한 결과입니다.
+
+We compared ways to add two links to a folded lattice with 27 vertices. In one checked configuration, every vertex is reachable in at most three steps from the designated starting vertex. This result concerns that graph and starting vertex.
